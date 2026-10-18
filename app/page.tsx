@@ -1,7 +1,7 @@
 "use client";
 
 import {
-  ArrowDownRight, ArrowUpRight, Award, Binary, ChevronRight, Cloud,
+  ArrowDownRight, ArrowUpRight, Award, Binary, ChevronRight, Cloud, Github,
   CircleUserRound, Crosshair, ExternalLink, GraduationCap, LockKeyhole,
   Mail, Menu, MessageCircle, Network, Newspaper, Phone, Radar,
   SearchCode, ShieldCheck, Terminal, Waypoints,
@@ -136,6 +136,7 @@ const contactMethods = [
   { label: "Phone", value: "+962 77 250 9964", href: "tel:+962772509964", icon: Phone },
   { label: "WhatsApp", value: "Send a message", href: "https://wa.me/962772509964", icon: MessageCircle },
   { label: "Instagram", value: "@ilt9", href: "https://www.instagram.com/ilt9/", icon: CircleUserRound },
+  { label: "GitHub", value: "alm6no5", href: "https://github.com/alm6no5/", icon: Github },
 ];
 
 function Brand() {
