@@ -1,3 +1,28 @@
+# Zaid Almaiah — Cybersecurity Portfolio
+
+Personal portfolio source for Zaid Ziad Almaiah, focused on penetration testing, web application security, and technical development.
+
+## 42 Amman — Cybersecurity & Web Development (Sep–Nov 2026)
+
+Completed hands-on training in HTML, CSS, JavaScript, web vulnerability identification and testing, Linux, and Git.
+
+### Featured graduation project: SecLabs
+
+Collaborated as a team member on **SecLabs**, a browser-based interactive web security learning sandbox built with HTML, CSS, and JavaScript. The project includes three demonstrations:
+
+- **Clickjacking:** UI redressing and iframe framing protections.
+- **Open Redirect:** unsafe redirection and allow-list-based validation.
+- **DOM Clobbering:** DOM named-property risks and defensive coding techniques.
+
+The labs compare vulnerable and fixed behaviors in controlled, educational simulations. Team credits are maintained in the original repository.
+
+- [Project repository and team credits](https://github.com/Professor606/42GraduationProject)
+- [Live demo](https://professor606.github.io/42GraduationProject/)
+
+---
+
+## Starter infrastructure notes
+
 # vinext-starter
 
 A clean full-stack starter running on
