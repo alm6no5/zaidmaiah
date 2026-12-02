@@ -37,6 +37,8 @@ const developmentSkills = [
   { name: "OOP", type: "Concept" },
   { name: "Data Structures", type: "Foundation" },
   { name: "Bash", type: "Scripting" },
+  { name: "Linux", type: "Operating System" },
+  { name: "Git", type: "Version Control" },
   { name: "C#", type: "Language" },
 ];
 const credentials = [
